@@ -8,11 +8,11 @@ A collection of my HTML, CSS, and JavaScript assignments, culminating in a perso
 
 ---
 
-## 👋 About Me
+# 👋 About Me
 
 I'm **Aditya Deshmukh**, a first-semester B.Tech CSE CORE student of 
-## Section -  K
-## ERP : RU-26-01618
+### Section -  K
+### ERP : RU-26-01618
 
 ---
 
