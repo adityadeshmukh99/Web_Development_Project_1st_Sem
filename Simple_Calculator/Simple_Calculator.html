@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <style>
+    /* Optional inline CSS – clean and minimal */
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background-color: #f0f4f8;
+    }
+
+    .calculator {
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 320px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: #1e3a8a;
+    }
+
+    input[type="number"] {
+      width: 90%;
+      padding: 0.6rem;
+      margin-bottom: 0.8rem;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin: 1rem 0;
+    }
+
+    button {
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      background-color: #1e3a8a;
+      color: #fff;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #fbbf24;
+      color: #1e3a8a;
+    }
+
+    #result {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #1e3a8a;
+      margin-top: 0.8rem;
+      min-height: 1.6rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="calculator">
+    <h1>Simple Calculator</h1>
+
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+
+    <div class="buttons">
+      <button onclick="add()">+</button>
+      <button onclick="subtract()">−</button>
+      <button onclick="multiply()">×</button>
+      <button onclick="divide()">÷</button>
+    </div>
+
+    <div id="result">Result will appear here</div>
+  </div>
+
+  <!-- Link to external script.js -->
+  <script src="script.js"></script>
+</body>
+</html>
